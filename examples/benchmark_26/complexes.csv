@@ -1,0 +1,27 @@
+pdb_id,antigen_chains,antibody_chains,af2_antigen_chains,af2_antibody_chains,af3_antigen_chains,af3_antibody_chains,notes
+7SGM,A,H;L,A,B;C,A,B;C,
+7SHY,A,C;D,A,B;C,A,B;C,
+7SJN,A,H;L,A,B;C,A,B;C,
+7SJO,A,H;L,A,B;C,A,B;C,
+7SOC,A,H;L,A,B;C,A,B;C,
+7SU0,C,H;L,A,B;C,A,B;C,
+7SU1,C,H;L,A,B;C,A,B;C,
+7SWN,A,H;L,A,B;C,A,B;C,
+7T25,E,H;L,A,B;C,A,B;C,
+7T73,E;F,H;L,C;D,A;B,C;D,A;B,
+7T77,E;F,H;L,A;B,C;D,A;B,C;D,
+7TFO,A;X,H;L,A;B,C;D,A;B,C;D,
+7TYV,A;a,D;E,A;B,C;D,A;B,C;D,
+7UED,M,H;L,A,B;C,A,B;C,
+7VNG,D,H;L,A,B;C,A,B;C,
+7VYR,R,H;L,A,B;C,A,B;C,
+7WRV,C,U;V,A,B;C,A,B;C,
+7X7O,B,H;L,A,B;C,A,B;C,
+7Z2M,I,H;L,A,B;C,A,B;C,
+7Z4T,I,H;L,A,B;C,A,B;C,
+7ZF9,E,H;L,A,B;C,A,B;C,
+7ZR7,B,H;L,A,B;C,A,B;C,
+8B7W,C,H;L,A,B,A,B,
+8F8X,B,C,A,B,A,B,nanobody
+8GV6,C;D,H;G,A;B,C;D,A;B,C;D,multimeric antigen
+8GV7,A;B,C;D,A;B,C;D,A;B,C;D,multimeric antigen

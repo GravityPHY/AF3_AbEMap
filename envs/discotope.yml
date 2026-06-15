@@ -1,0 +1,16 @@
+name: epitope-discotope
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - biopython>=1.79
+  - numpy>=1.23
+  - pandas>=1.5
+  - scikit-learn>=1.1
+  - requests>=2.28
+  - scipy>=1.9
+  - pytorch>=2.0
+  - pip
+  - pip:
+      - fair-esm

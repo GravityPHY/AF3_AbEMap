@@ -1,0 +1,20 @@
+name: epitope-af3
+# AlphaFold3 is installed as an SCC system module (module load alphafold3/3.0.0).
+# This conda environment provides the Python post-processing stack for contact-frequency
+# aggregation after AF3 inference has been run externally.
+#
+# Before running AF3 steps, set:
+#   export AF3_BINARY=/path/to/run_alphafold.py
+#   export AF3_WEIGHTS_DIR=/path/to/af3_weights/
+# The weights are available on SCC at: /projectnb/docking/mlzs/af3_info/af3_weights/
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - biopython>=1.79
+  - numpy>=1.23
+  - pandas>=1.5
+  - scipy>=1.9
+  - requests>=2.28
+  - pip

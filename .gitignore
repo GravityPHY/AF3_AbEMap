@@ -1,0 +1,46 @@
+AGENTS.md
+WORKFLOW.md
+
+# Nextflow
+work/
+.nextflow/
+.nextflow.log*
+nextflow.log*
+
+# Pipeline outputs
+data/results/
+data/benchmark/structures/
+
+# Conda environments (rebuilt from envs/*.yml)
+envs/*/
+!envs/*.yml
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Editor / OS
+.DS_Store
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Logs and temp files
+*.log
+*.tmp
+slurm-*.out
+slurm-*.err
